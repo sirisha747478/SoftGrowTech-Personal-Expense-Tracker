@@ -1,0 +1,5 @@
+{
+  "name": "Personal Expense Tracker",
+  "description": "Track daily expenses and income, view summaries, and manage finances.",
+  "requestFramePermissions": []
+}
